@@ -17,6 +17,16 @@ if necessary, also view the file history.
 <a href="https://teams.microsoft.com/l/meetup-join/19%3ameeting_OGM2M2NiNGUtMmYyYi00NTAxLWJlOWUtNGJiYzhmZWJmMTRj%40thread.v2/0?context=%7b%22Tid%22%3a%22cd62a082-2dff-4531-9639-704a86053b5c%22%2c%22Oid%22%3a%22d63d16ce-f5c2-43f0-86fc-79cd9c3b38d7%22%7d">
 Join the meeting via this link!</a>
 
+## Documents
+File 
+[ISO_PAS_8329__xMCF_3.2__as_of_2026-11-18.docx](./ISO_PAS_8329__xMCF_3.2__as_of_2026-11-18.docx) 
+is the recent version of the draft &chi;MCF 3.2 standard. 
+It is based on the version 
+[ISO_PAS_8329__xMCF_3.2.docx](https://github.com/economidis-nick/createXSDforxMCF/blob/44e910592e781c611b14b9fcd8c70c2d85bd04b1/V3.2/ISO_PAS_8329__xMCF_3.2.docx)
+of commit [44e9105](https://github.com/economidis-nick/createXSDforxMCF/commit/44e910592e781c611b14b9fcd8c70c2d85bd04b1), 
+but with changes from issue [#113](https://github.com/economidis-nick/createXSDforxMCF/issues/113) confirmed.
+(See commit [b74b934](https://github.com/economidis-nick/createXSDforxMCF/commit/b74b934446fc0908fbbf3f2dbf087ab50f88dffb).)
+
 <!--
 ## Minutes
 
