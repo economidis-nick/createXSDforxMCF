@@ -4,10 +4,12 @@
 ## Draft Agenda 
 
 - Welcome \& Flying over today's topics
-- Timeline for next release
-- Work in progress — focus on issues [#95](https://github.com/economidis-nick/createXSDforxMCF/issues/95) / [#94](https://github.com/economidis-nick/createXSDforxMCF/issues/94) / [#106](https://github.com/economidis-nick/createXSDforxMCF/issues/106) / [#105](https://github.com/economidis-nick/createXSDforxMCF/issues/105) / [#61](https://github.com/economidis-nick/createXSDforxMCF/issues/61)
-- Focus on XML / DOC suggestions, XSD- / Schematron-definition \& examples
-- Steps we should take next 
+- Discuss comment to issue [#105](https://github.com/economidis-nick/createXSDforxMCF/issues/105)  —  continued
+- Discuss Templates for `<custom_attributes/>`  —  continued
+- Work in progress — focus on issues [#95](https://github.com/economidis-nick/createXSDforxMCF/issues/95) / [#117](https://github.com/economidis-nick/createXSDforxMCF/issues/117) / [#118](https://github.com/economidis-nick/createXSDforxMCF/issues/118) / [#94](https://github.com/economidis-nick/createXSDforxMCF/issues/94) /
+- Action Items Connected with Schematron
+- Cooperation Model (just for reference) 
+- Next meetings 
 
 Feedback and suggestions for changes to this draft agenda are very welcome!
 
