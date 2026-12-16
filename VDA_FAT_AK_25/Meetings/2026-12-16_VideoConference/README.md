@@ -33,5 +33,9 @@ For minutes, see attached PDF file:
 
 | day \& time                  | group                                     | objective                            |
 |------------------------------|-------------------------------------------|--------------------------------------|
-| Wed. 2027-01-13, 15:00 CET   | focus group on the issues #105 \& #61     |                                      |
+| Wed. 2027-01-13, 15:00 CET   | focus group on specific issues            |                                      |
+| Wed. 2027-01-20, 15:00 CET   | focus group on specific issues            |                                      |
+| Wed. 2027-01-27, 15:00 CET   | focus group on specific issues            |                                      |
+| Wed. 2027-02-03, 15:00 CET   | focus group on specific issues            |                                      |
+| Wed. 2027-02-10, 15:00 CET   | focus group on specific issues            |                                      |
 

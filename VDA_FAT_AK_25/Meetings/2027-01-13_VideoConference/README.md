@@ -5,7 +5,7 @@
 
 - Welcome \& Flying over today's topics
 - Timeline for next release
-- Work in progress — focus on issues [#95](https://github.com/economidis-nick/createXSDforxMCF/issues/95) / [#94](https://github.com/economidis-nick/createXSDforxMCF/issues/94) / [#106](https://github.com/economidis-nick/createXSDforxMCF/issues/106) / [#105](https://github.com/economidis-nick/createXSDforxMCF/issues/105) / [#61](https://github.com/economidis-nick/createXSDforxMCF/issues/61)
+- Work in progress — focus on specific issues 
 - Focus on XML / DOC suggestions, XSD- / Schematron-definition \& examples
 - Steps we should take next 
 
@@ -25,7 +25,7 @@ For minutes, see attached PDF file:
 -->
 
 
-<!--
+
 
 <hr/>
 
@@ -33,6 +33,8 @@ For minutes, see attached PDF file:
 
 | day \& time                  | group                                     | objective                            |
 |------------------------------|-------------------------------------------|--------------------------------------|
-| Wed. 2027-01-13, 15:00 CET   | focus group on the issues #105 \& #61     |                                      |
+| Wed. 2027-01-20, 15:00 CET   | focus group on specific issues            |                                      |
+| Wed. 2027-01-27, 15:00 CET   | focus group on specific issues            |                                      |
+| Wed. 2027-02-03, 15:00 CET   | focus group on specific issues            |                                      |
+| Wed. 2027-02-10, 15:00 CET   | focus group on specific issues            |                                      |
 
--->
