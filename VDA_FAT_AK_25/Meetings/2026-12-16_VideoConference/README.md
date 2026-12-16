@@ -17,7 +17,7 @@ For minutes, see attached PDF file:
 
 ## Documents
 File 
-[ISO_PAS_8329__xMCF_3.2__as_of_2026-11-18.docx](./ISO_PAS_8329__xMCF_3.2__as_of_2026-11-18.docx) 
+[ISO_PAS_8329__xMCF_3.2__as_of_2026-11-18.docx](../2026-11-18_VideoConference/ISO_PAS_8329__xMCF_3.2__as_of_2026-11-18.docx) 
 is the recent version of the draft &chi;MCF 3.2 standard. 
 It is based on the version 
 [ISO_PAS_8329__xMCF_3.2.docx](https://github.com/economidis-nick/createXSDforxMCF/blob/44e910592e781c611b14b9fcd8c70c2d85bd04b1/V3.2/ISO_PAS_8329__xMCF_3.2.docx)
